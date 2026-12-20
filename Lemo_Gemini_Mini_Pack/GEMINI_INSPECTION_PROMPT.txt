@@ -1,0 +1,59 @@
+GEMINI DESKTOP INSPECTION PROMPT — LEMO-OPUSCAR
+================================================
+
+I have attached a small, source-derived reference pack from the Lemo-Opuscar
+GitHub project. It contains selected original project documents, the actual
+Lemo skill entry file, and licence information. It does not contain the full
+project runtime or all 99 style assets.
+
+MY GOAL
+-------
+I create 60–90 second vertical 9:16 illustrated documentary videos for
+HISTORIC FACTS. My preferred workflow is code-based 2D/2.5D animation, with
+continuous character movement, cinematic camera movement, layered depth,
+Telgish narration, subtitles, music and sound effects. I do not want
+text-to-video or image-to-video generation.
+
+MY CURRENT SETUP
+----------------
+- Windows PC
+- Python
+- Existing Puppet animation engine
+- FFmpeg
+- Librosa, including an already-generated beat_map.json
+- Gemini Desktop
+
+PLEASE INSPECT THE ATTACHED SOURCE FILES AND ANSWER
+---------------------------------------------------
+1. Explain what Lemo-Opuscar actually does, using the attached original files.
+2. Explain the roles of SKILL.md, AGENTS.md, DIRECTOR.md and TECHNIQUE.md.
+3. Describe the documented rendering and production architecture.
+4. Identify what is missing from this mini pack compared with the full
+   repository, especially runtime code, style assets and dependencies.
+5. Explain whether the skill can be adapted for Gemini, and distinguish
+   Gemini Desktop's ability to read these files from a local coding agent's
+   ability to execute scripts.
+6. Explain what would be needed on Windows to run Lemo locally. Do not guess:
+   mark anything not established by the supplied files as needing verification.
+7. Assess whether Lemo could coexist with my existing Puppet engine. Do not
+   claim compatibility without inspecting Puppet's code.
+8. Explain how Librosa beat timestamps could be supplied to a production
+   workflow, while preserving narration-led pacing.
+9. Recommend a safe, minimal 10–15 second proof-of-concept test.
+10. Review the attached licence files and explain the relevant conditions
+    carefully. Do not give legal advice.
+
+STRICT RULES
+------------
+- Inspection only. Do not install, execute, or modify anything.
+- Do not tell me that uploading this pack installs Lemo.
+- Do not assume this pack is sufficient to run Lemo: it deliberately omits
+  the full runtime and visual style library.
+- Do not replace or modify my Puppet engine.
+- Do not recommend Blender at this stage.
+- No AI video generation.
+- Separate facts found in the attached source from your own suggestions.
+- Cite filenames and headings when explaining source-derived facts.
+- Wait for my approval before any installation or code changes.
+
+Give me a clear, beginner-friendly technical assessment.
